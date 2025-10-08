@@ -1,0 +1,11 @@
+APILAR 100
+STORE r1       
+APILAR 50
+STORE r2       
+LOAD r1        
+LOAD r2        
+SUMAR
+STORE r3       
+LOAD r3
+IMPRIMIR
+HALT

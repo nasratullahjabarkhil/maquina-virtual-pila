@@ -1,0 +1,53 @@
+
+        <html><head><meta charset="utf-8"><style>
+        body{font-family:Arial; background:grey;}
+        .step{background:white; padding:10px; margin:10px; border-radius:8px;}
+        .cell{display:inline-block; border:1px solid #ccc; padding:5px; margin:3px; border-radius:5px;}
+        .meta{font-weight:bold; margin-bottom:5px;}
+        </style></head><body>
+        <h1>Ejecución de la Máquina Virtual</h1>
+        
+            <div class='step'>
+                <div class='meta'>IP=0 | PUSH_SYM Yo</div>
+                <div class='pila'>[vacía]</div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=1 | PUSH_SYM estudia</div>
+                <div class='pila'><div class='cell'>Yo</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=2 | PUSH_SYM en</div>
+                <div class='pila'><div class='cell'>estudia</div><div class='cell'>Yo</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=3 | PUSH_SYM la</div>
+                <div class='pila'><div class='cell'>en</div><div class='cell'>estudia</div><div class='cell'>Yo</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=4 | PUSH_SYM casa</div>
+                <div class='pila'><div class='cell'>la</div><div class='cell'>en</div><div class='cell'>estudia</div><div class='cell'>Yo</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=5 | PRINT_SEQ 5</div>
+                <div class='pila'><div class='cell'>casa</div><div class='cell'>la</div><div class='cell'>en</div><div class='cell'>estudia</div><div class='cell'>Yo</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=6 | HALT </div>
+                <div class='pila'>[vacía]</div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+        </body></html>
+        

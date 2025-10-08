@@ -1,0 +1,7 @@
+PUSH_SYM Yo
+PUSH_SYM estudia
+PUSH_SYM en
+PUSH_SYM la
+PUSH_SYM casa
+PRINT_SEQ 5
+HALT

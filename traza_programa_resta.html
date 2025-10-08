@@ -1,0 +1,41 @@
+
+        <html><head><meta charset="utf-8"><style>
+        body{font-family:Arial; background:grey;}
+        .step{background:white; padding:10px; margin:10px; border-radius:8px;}
+        .cell{display:inline-block; border:1px solid #ccc; padding:5px; margin:3px; border-radius:5px;}
+        .meta{font-weight:bold; margin-bottom:5px;}
+        </style></head><body>
+        <h1>Ejecución de la Máquina Virtual</h1>
+        
+            <div class='step'>
+                <div class='meta'>IP=0 | APILAR 50</div>
+                <div class='pila'>[vacía]</div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=1 | APILAR 30</div>
+                <div class='pila'><div class='cell'>50.0</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=2 | RESTAR </div>
+                <div class='pila'><div class='cell'>30.0</div><div class='cell'>50.0</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=3 | IMPRIMIR </div>
+                <div class='pila'><div class='cell'>20.0</div></div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+            <div class='step'>
+                <div class='meta'>IP=4 | HALT </div>
+                <div class='pila'>[vacía]</div>
+                <div class='regs'>[sin registros]</div>
+            </div>
+            
+        </body></html>
+        
